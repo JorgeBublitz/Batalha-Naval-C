@@ -1,3 +1,7 @@
+﻿<div align="center">
+  <img src="./assets/banner.svg" alt="Jogo do Caderno — Batalha Naval em C" width="100%" />
+</div>
+
 <div align="center">
 
 <h1>Jogo do Caderno — Batalha Naval em C</h1>
